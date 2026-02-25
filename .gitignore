@@ -1,0 +1,102 @@
+# PGIS - Privacy Protection
+# This .gitignore prevents accidentally committing personal health data
+
+# Personal profile files (customize template, don't commit personalized version)
+references/my_profile.md
+references/*_profile.md
+!references/user_profile.md
+
+# Output directories containing personal health data
+pgis_reports/
+outputs/
+reports/
+
+# Audio files (may contain personal health information in speech)
+*.mp3
+*.wav
+*.m4a
+
+# Visual reports and presentations
+*.pdf
+*.pptx
+*.png
+*.jpg
+*.jpeg
+*.gif
+!templates/example_infographic.png
+
+# Screenshots (likely contain personal CGM/Garmin data)
+screenshots/
+images/personal/
+
+# Data files
+*.csv
+*.xlsx
+*.json
+*.db
+*.sqlite
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables (may contain API keys or personal info)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# Personal notes
+notes.md
+personal_notes.md
+TODO.md
+journal.md
+
+# Custom scripts with personal data
+my_*.py
+personal_*.py
