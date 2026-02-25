@@ -2,6 +2,12 @@
 
 **Performance Glycemic Intelligence System** - An integrated decision-support framework for optimizing endurance training while managing Type 2 diabetes.
 
+## 📣 Announcement
+
+Read the full story behind PGIS: [From Patient Data to Open Source: Why I Built the Performance Glycemic Intelligence System (PGIS)](https://www.doctorswhocode.blog/blog/from-patient-data-to-open-source-why-i-built-the-performance-glycemic-intelligence-system-pgis)
+
+This post explores the intersection of medicine, technology, and personal health, and explains why PGIS was released as an open-source project for physicians who code and individuals managing Type 2 diabetes.
+
 ## ⚠️ IMPORTANT: Privacy & Data Safety
 
 **This repository contains TEMPLATE files only.** Before using this system:
